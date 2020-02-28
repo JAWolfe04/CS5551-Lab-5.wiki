@@ -1,0 +1,45 @@
+* [Team Details](#Team-Details)
+* [Objectives](#Objectives)
+* [Steps](#Steps)
+* [Youtube Video](#Youtube-Video)
+* [Configuration](#Configuration)
+* [References](#References)
+
+# Team Details
+<table>
+    <tr>
+        <th>Student</th>
+        <th>Email</th>
+        <th>Github ID</th>
+        <th>Class ID</th>
+    </tr>
+    <tr>
+        <td>Jonathan Wolfe</td>
+        <td>jawhf4@mail.umkc.edu</td>
+        <td>JAWolfe04</td>
+        <td>28</td>
+    </tr>
+    <tr>
+        <td>Bill Yerkes</td>
+        <td>wy2n6@mail.umkc.edu</td>
+        <td>BillYerkes</td>
+        <td>31</td>
+    </tr>
+</table>
+
+# Objectives
+Create Object storage and host a static html file on AWS S3 bucket. Should include both wiki link and a 2-minute video link about the work done.
+
+#Steps
+
+# Youtube Video
+Bill Yerkes's video:
+[![Video Demonstration](https://img.youtube.com/vi/Ep33lPxNSxQ/0.jpg)](https://www.youtube.com/watch?v=Ep33lPxNSxQ)
+
+Jonathan Wolfe's video:
+
+# Configuration
+* Enabled static web hosting to "Use this bucket to host a website" and "WeatherApp.html" as Index Document
+
+# References
+1. [How to Host your static web app on AWS S3 in 10 steps.](https://dev.to/samueldaviddelacruz/how-to-host-your-static-web-app-on-aws-s3-in-10-steps-3kgp)
