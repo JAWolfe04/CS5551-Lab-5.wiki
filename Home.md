@@ -32,27 +32,57 @@ Create Object storage and host a static html file on AWS S3 bucket. Should inclu
 
 # Steps
 ### Create AWS Account
-![]()
+Navigate to the [AWS Console](https://aws.amazon.com/console/) and Create a new account. Continue through the prompts until the account is created.
+
+![Create AWS Account](https://github.com/JAWolfe04/CS5551-Lab-5/blob/master/Documentation/Create%20AWS%20Account.png)
 
 ### Create S3 Bucket
-![]()
+Next navigate to the S3 section on the console and Create Bucket. Complete prompts until the bucket is created.
+
+![Create S3 Bucket](https://github.com/JAWolfe04/CS5551-Lab-5/blob/master/Documentation/Create%20Bucket.png)
 
 ### Upload Files
-![]()
-![]()
+Inside the bucket, click the Upload button to add the required files. Continue through the prompts to add the files.
+
+![Upload Files](https://github.com/JAWolfe04/CS5551-Lab-5/blob/master/Documentation/Upload%20Files.png)
+![Upload Files-2](https://github.com/JAWolfe04/CS5551-Lab-5/blob/master/Documentation/Upload%20Files-2.png)
 
 ### Unblock Public Access
-![]()
+Navigate to the "Permissions" tab, click the "Block public access" button then "Edit" button to set the "Block all public access" to "Off" then click "Save".
+
+![Unblock Public Access](https://github.com/JAWolfe04/CS5551-Lab-5/blob/master/Documentation/Unblock%20Public%20Access.png)
 
 ### Set Bucket Policy
-![]()
+Next click the "Bucket Policy" button. In the Bucket Policy Editor, enter the policies you wish to implement to allow access to the bucket contents then click save. You will be warned about public access. We used:
+
+```json
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "AddPerm",
+            "Effect": "Allow",
+            "Principal": "*",
+            "Action": "s3:GetObject",
+            "Resource": "arn:aws:s3:::cs5551lab4/*"
+        }
+    ]
+}
+```
+
+![Set Bucket Policy](https://github.com/JAWolfe04/CS5551-Lab-5/blob/master/Documentation/Set%20Bucket%20Policy.png)
 
 ### Set Static Hosting
-![]()
+Navigate to the "Properties" tab and click on Static Web Hosting. Fill in the required fields.
+
+![Set Static Hosting](https://github.com/JAWolfe04/CS5551-Lab-5/blob/master/Documentation/Set%20Static%20Hosting.png)
 
 ### Host Static HTML
-[Bill Yerkes's Bucket Page](https://umkclab5.s3.us-east-2.amazonaws.com/testpage.html)
-[Jonathan Wolfe's Bucket Page](http://cs5551lab4.s3-website.us-east-2.amazonaws.com)
+The following are the resulting page links.
+
+[Bill Yerkes's Static HTML Page](https://umkclab5.s3.us-east-2.amazonaws.com/testpage.html)
+
+[Jonathan Wolfe's Static HTML Page](http://cs5551lab4.s3-website.us-east-2.amazonaws.com)
 
 # Youtube Video
 Bill Yerkes's video:
