@@ -45,6 +45,7 @@ Next navigate to the S3 section on the console and Create Bucket. Complete promp
 Inside the bucket, click the Upload button to add the required files. Continue through the prompts to add the files.
 
 ![Upload Files](https://github.com/JAWolfe04/CS5551-Lab-5/blob/master/Documentation/Upload%20Files.png)
+
 ![Upload Files-2](https://github.com/JAWolfe04/CS5551-Lab-5/blob/master/Documentation/Upload%20Files-2.png)
 
 ### Unblock Public Access
@@ -78,7 +79,7 @@ Navigate to the "Properties" tab and click on Static Web Hosting. Fill in the re
 ![Set Static Hosting](https://github.com/JAWolfe04/CS5551-Lab-5/blob/master/Documentation/Set%20Static%20Hosting.png)
 
 ### Host Static HTML
-The following are the resulting page links.
+The following are the resulting page links:
 
 [Bill Yerkes's Static HTML Page](https://umkclab5.s3.us-east-2.amazonaws.com/testpage.html)
 
