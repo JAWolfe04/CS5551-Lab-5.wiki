@@ -92,7 +92,7 @@ Bill Yerkes's video:
 
 Jonathan Wolfe's video:
 
-
+[![Video Demonstration](https://img.youtube.com/vi/0Uvztq9tKP8/0.jpg)](https://www.youtube.com/watch?v=0Uvztq9tKP8)
 
 # Configuration
 * Enabled static web hosting to "Use this bucket to host a website" and "WeatherApp.html" as Index Document
