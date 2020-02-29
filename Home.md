@@ -31,6 +31,28 @@
 Create Object storage and host a static html file on AWS S3 bucket. Should include both wiki link and a 2-minute video link about the work done.
 
 # Steps
+### Create AWS Account
+![]()
+
+### Create S3 Bucket
+![]()
+
+### Upload Files
+![]()
+![]()
+
+### Unblock Public Access
+![]()
+
+### Set Bucket Policy
+![]()
+
+### Set Static Hosting
+![]()
+
+### Host Static HTML
+[Bill Yerkes's Bucket Page](https://umkclab5.s3.us-east-2.amazonaws.com/testpage.html)
+[Jonathan Wolfe's Bucket Page](http://cs5551lab4.s3-website.us-east-2.amazonaws.com)
 
 # Youtube Video
 Bill Yerkes's video:
